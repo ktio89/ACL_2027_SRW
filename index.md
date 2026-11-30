@@ -11,6 +11,18 @@ order: 1
 
 The Student Research Workshop (SRW) is a forum for students working in computational linguistics, natural language processing, and machine learning to present their research and receive feedback.
 
+## Important SRW dates
+
+| Event | Date |
+| --- | --- |
+| SRW sessions | TBA |
+| Pre-submission mentoring deadline | TBA |
+| SRW paper submission deadline | TBA |
+| Acceptance notifications | TBA |
+| Camera-ready deadline | TBA |
+
+See the [Call for Papers]({{ '/cfp' | relative_url }}) for the SRW timeline.
+
 ## ACL 2027 conference dates
 
 [ACL 2027](https://2027.aclweb.org/) will take place in Kyoto, Japan.
@@ -22,17 +34,5 @@ The Student Research Workshop (SRW) is a forum for students working in computati
 | Tutorials | August 17, 2027 |
 | Workshops | August 18–19, 2027 |
 | Main conference | August 20–22, 2027 |
-
-## Student Research Workshop dates
-
-| Event | Date |
-| --- | --- |
-| SRW sessions | TBA |
-| Pre-submission mentoring deadline | TBA |
-| SRW paper submission deadline | TBA |
-| Acceptance notifications | TBA |
-| Camera-ready deadline | TBA |
-
-See the [Call for Papers]({{ '/cfp' | relative_url }}) for the SRW timeline.
 
 The workshop follows the [ACL anti-harassment policy](https://www.aclweb.org/adminwiki/index.php?title=Anti-Harassment_Policy).
