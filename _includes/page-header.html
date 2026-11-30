@@ -1,16 +1,21 @@
 <section class="page-header">
   <h1 class="project-name">{{ site.title }}</h1>
   <h2 class="project-tagline">{{ site.tagline }}</h2>
-  <p>Draft workshop website</p>
-  <a href="{{ '/' | relative_url }}" class="btn">Welcome</a>
-  <a href="{{ '/schedule' | relative_url }}" class="btn">Program</a>
-  <a href="{{ '/accepted_papers' | relative_url }}" class="btn">Accepted Papers</a>
-  <a href="{{ '/cfp' | relative_url }}" class="btn">Call for Papers</a>
-  <a href="{{ '/author' | relative_url }}" class="btn">Author Guidelines</a>
-  <a href="{{ '/mentoring' | relative_url }}" class="btn">Mentoring</a>
-  <a href="{{ '/travel_grant' | relative_url }}" class="btn">Travel and Grants</a>
-  <a href="{{ '/organization' | relative_url }}" class="btn">Organization</a>
-  <a href="{{ '/faq' | relative_url }}" class="btn">FAQs</a>
-  <a href="{{ '/sponsors' | relative_url }}" class="btn">Sponsors</a>
-  <a href="{{ '/acknowledgement' | relative_url }}" class="btn">Acknowledgement</a>
+  <nav class="header-nav" aria-label="Main navigation">
+    <div class="header-nav-row">
+      <a href="{{ '/' | relative_url }}" class="btn">Welcome</a>
+      <a href="{{ '/schedule' | relative_url }}" class="btn">Program</a>
+      <a href="{{ '/accepted_papers' | relative_url }}" class="btn">Accepted Papers</a>
+      <a href="{{ '/cfp' | relative_url }}" class="btn">Call for Papers</a>
+      <a href="{{ '/author' | relative_url }}" class="btn">Author Guidelines</a>
+      <a href="{{ '/mentoring' | relative_url }}" class="btn">Mentoring</a>
+    </div>
+    <div class="header-nav-row">
+      <a href="{{ '/travel_grant' | relative_url }}" class="btn">Travel and Grants</a>
+      <a href="{{ '/organization' | relative_url }}" class="btn">Organization</a>
+      <a href="{{ '/faq' | relative_url }}" class="btn">FAQs</a>
+      <a href="{{ '/sponsors' | relative_url }}" class="btn">Sponsors</a>
+      <a href="{{ '/acknowledgement' | relative_url }}" class="btn">Acknowledgement</a>
+    </div>
+  </nav>
 </section>

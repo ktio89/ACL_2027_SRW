@@ -141,13 +141,14 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 .main-content a:hover { color: var(--purple); text-decoration: underline; }
 .main-content a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 
-.page-header .btn { display: inline-block; margin-bottom: 1rem; color: #fff; background-color: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.2); border-style: solid; border-width: 1px; border-radius: 0.3rem; transition: color 0.2s, background-color 0.2s, border-color 0.2s; }
+.header-nav { display: flex; flex-direction: column; gap: 0.75rem; }
+.header-nav-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+
+.page-header .btn { display: inline-block; color: #fff; background-color: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.2); border-style: solid; border-width: 1px; border-radius: 0.3rem; transition: color 0.2s, background-color 0.2s, border-color 0.2s; }
 .page-header .btn:hover, .page-header .btn:focus-visible { color: #fff; text-decoration: none; background-color: rgba(255, 255, 255, 0.2); border-color: rgba(255, 255, 255, 0.3); }
-.btn + .btn { margin-left: 1rem; }
 @media screen and (min-width: 64em) { .page-header .btn { padding: 0.75rem 1rem; } }
 @media screen and (min-width: 42em) and (max-width: 84em) { .page-header .btn { padding: 0.6rem 0.9rem; font-size: 0.9rem; } }
-@media screen and (max-width: 42em) { .page-header .btn { display: block; width: 100%; padding: 0.75rem; font-size: 0.9rem; }
-  .btn + .btn { margin-top: 1rem; margin-left: 0; } }
+@media screen and (max-width: 42em) { .page-header .btn { padding: 0.6rem 0.75rem; font-size: 0.9rem; } }
 
 .page-header { color: #fff; text-align: center; background-color: var(--purple); background-image: linear-gradient(120deg, #351563, #612b96 52%, #2446a3); }
 @media screen and (min-width: 64em) { .page-header { padding: 5rem 6rem; } }
@@ -159,7 +160,7 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 @media screen and (min-width: 42em) and (max-width: 64em) { .project-name { font-size: 2.25rem; } }
 @media screen and (max-width: 42em) { .project-name { font-size: 1.75rem; } }
 
-.project-tagline { margin-bottom: 2rem; font-weight: normal; color: #e5e8ff; }
+.page-header .project-tagline { margin-top: 0.85rem; margin-bottom: 2rem; font-weight: normal; color: #e5e8ff; }
 @media screen and (min-width: 64em) { .project-tagline { font-size: 1.25rem; } }
 @media screen and (min-width: 42em) and (max-width: 64em) { .project-tagline { font-size: 1.15rem; } }
 @media screen and (max-width: 42em) { .project-tagline { font-size: 1rem; } }
