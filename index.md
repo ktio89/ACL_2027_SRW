@@ -22,6 +22,7 @@ The Student Research Workshop (SRW) is a forum for students working in computati
 | Camera-ready deadline | TBA |
 
 See the [Call for Papers]({{ '/cfp' | relative_url }}) for the SRW timeline.
+{: .table-note }
 
 ## ACL 2027 conference dates
 
@@ -36,4 +37,4 @@ See the [Call for Papers]({{ '/cfp' | relative_url }}) for the SRW timeline.
 | Main conference | August 20–22, 2027 |
 
 The workshop follows the [ACL anti-harassment policy](https://www.aclweb.org/adminwiki/index.php?title=Anti-Harassment_Policy).
-{: .workshop-policy }
+{: .table-note }
