@@ -7,6 +7,8 @@ order: 1
 
 # Welcome to ACL SRW 2027
 
+<p style="color: #b00020;"><strong>This website is under construction. All information is preliminary and has yet to be confirmed.</strong></p>
+
 The Student Research Workshop (SRW) is a forum for students working in computational linguistics, natural language processing, and machine learning to present their research and receive feedback.
 
 ## ACL 2027 conference dates
