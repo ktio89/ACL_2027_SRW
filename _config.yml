@@ -19,7 +19,7 @@
 theme: jekyll-theme-cayman
 # Site Settings
 locale                   : "en"
-baseurl                  : "/srw-website"
+baseurl                  : "/ACL_2027_SRW"
 title                    : "ACL Student Research Workshop (SRW) 2025"
 title_separator          : "-"
 name                     : "ACL"
