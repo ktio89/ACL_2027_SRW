@@ -19,7 +19,7 @@
 theme: jekyll-theme-cayman
 # Site Settings
 locale                   : "en"
-baseurl                  : ""
+baseurl                  : "/srw-website"
 title                    : "ACL Student Research Workshop (SRW) 2025"
 title_separator          : "-"
 name                     : "ACL"
@@ -47,7 +47,6 @@ google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
 # Google services
-google_analytics: G-H0WTYZKZ8Y
 
 # SEO Related
 google_site_verification :
@@ -64,3 +63,6 @@ footer-links:
   github: acl2025-srw
   twitter: acl_srw
   
+
+exclude:
+  - "sponsors copy.md"

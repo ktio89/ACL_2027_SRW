@@ -69,7 +69,7 @@ Authors are required to honour the ethical code set out in the ACM Code of Ethic
 
 ## Follow style and format guidelines
 
-The style guidelines are specified under Submission Requirements in the [Call for Papers](https://acl2025-srw.github.io/cfp).  
+The style guidelines are specified under Submission Requirements in the [Call for Papers]({{ '/cfp' | relative_url }}).
 
 ## Paper Submission
 

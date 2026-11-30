@@ -27,11 +27,11 @@ If you would like to get feedback from mentors, please fill in this [form](https
 ----
 # News Alerts
 
-July 19: [Program schedule](https://acl2025-srw.github.io/schedule) is updated.
+July 19: [Program schedule]({{ '/schedule' | relative_url }}) is updated.
 
-July 9: Acknowledgement [update](https://acl2025-srw.github.io/acknowledgement) with deepest thanks.
+July 9: Acknowledgement [update]({{ '/acknowledgement' | relative_url }}) with deepest thanks.
 
-July 9: Accepted papers are [listed](https://acl2025-srw.github.io/accepted_papers).
+July 9: Accepted papers are [listed]({{ '/accepted_papers' | relative_url }}).
 
 June 26, 2025: You can download the different versions of ACL logo from [here](https://drive.google.com/drive/folders/1GtkNVmq_bogb9ZJwzKWyyX2Q_0fMkOQg).
 
@@ -41,7 +41,7 @@ Update: You can upload the copyright transfer file when submitting the camera-re
 
 June 26, 2025: Grant has been notified to the applicants.
 
-June 25, 2025: The Camera-ready version submission has been open! Student Status Proof is Required! (details can be found [here](https://acl2025-srw.github.io/author#:~:text=Student%20Status%20Proof).)
+June 25, 2025: The Camera-ready version submission has been open! Student Status Proof is Required! (details can be found [here]({{ '/author' | relative_url }}#:~:text=Student%20Status%20Proof).)
 
 June 25, 2025: At least one author of each accepted paper must complete the registration by this date. SRW attendees must register for the '[Full Conference](https://2025.aclweb.org/)' (not workshops only), as the SRW will be held during the main conference. Virtual registration is permitted.
 
@@ -51,12 +51,12 @@ June 21, 2025: All the reviews have been returned to the authors.
 
 June 6, 2025: Filling this [form](https://cryptpad.fr/form/#/2/form/view/IrfF8hdarp0UwDMlrIApSUjPIo5XoyzsBLRHIPkhMIU/) for obtaining a VISA in advance, more [info](https://2025.aclweb.org/visa/) here.
 
-May 24, 2025: [Grant Application Guideline](https://acl2025-srw.github.io/travel_grant) has been updated
+May 24, 2025: [Grant Application Guideline]({{ '/travel_grant' | relative_url }}) has been updated
 
 ----
 !! -- We are recruiting mentors and reviewers!
 
-~~Mentoring is a great way to meet new researchers interested in your research area, and to have a positive impact on the ACL community. See more info in [mentoring](https://acl2025-srw.github.io/mentoring) page. Please fill out this form if you are interested!~~
+~~Mentoring is a great way to meet new researchers interested in your research area, and to have a positive impact on the ACL community. See more info in [mentoring]({{ '/mentoring' | relative_url }}) page. Please fill out this form if you are interested!~~
 
 
 Also, we are also seeking reviewers whose responsibilities include evaluating papers and providing constructive feedback. If you are interested, please complete this [form](https://forms.gle/SZVFgniyvZaYQ84k8).  

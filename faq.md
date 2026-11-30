@@ -6,7 +6,7 @@ order : 1
 ---
 
 #### Q: Can I submit my non-archival accepted paper in other venues?
-__A:__ Yes, as long as the other venues follow a similar double-submission policy. We refer authors to the detailed requirements outlined in our [Author Guidelines]((https://acl2025-srw.github.io/author)).
+__A:__ Yes, as long as the other venues follow a similar double-submission policy. We refer authors to the detailed requirements outlined in our [Author Guidelines]({{ '/author' | relative_url }}).
 
 For papers submitted to the ACL main conference, please note that according to the ACL policy, authors are not permitted to submit the same work to another archival venue (such as SRW) while the paper is under review, committed, or awaiting a decision. See more [here](https://aclrollingreview.org/organizers).
 
@@ -23,7 +23,7 @@ __A:__ Only the first author is required to be a student;other authors may or ma
 __A:__ Thesis proposals are to be submitted in the same ACL Overleaf Long Paper template. The maximum page limit for the proposal should be 8 pages (plus unlimited pages for references and appendices). We include Thesis Proposals as a separate track in the submission website since these might involve works overlapping many different areas of NLP. Please refer to the following examples from past years - [1](https://aclanthology.org/2024.eacl-srw.27.pdf) and [2](https://aclanthology.org/2024.naacl-srw.27.pdf).
 
 <!-- #### Q: How do I submit to the presubmission mentorship?
-__A:__ Head over to the submission link on SoftConf (now available [here](https://acl2025-srw.github.io/mentoring)). Select "Make a new submission" -> "Click Here to make a new Pre-submission Mentoring Application". You will have to create a START account if you previosuly did not have one. -->
+__A:__ Head over to the submission link on SoftConf (now available [here]({{ '/mentoring' | relative_url }})). Select "Make a new submission" -> "Click Here to make a new Pre-submission Mentoring Application". You will have to create a START account if you previosuly did not have one. -->
 
 <!-- #### Q: How do I submit to the workshop?
 Submission link for the workshop is now available [here](https://softconf.com/acl2023/srw-submissions). Select "Make a new submission" and fill out the form. -->

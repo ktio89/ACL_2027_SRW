@@ -23,11 +23,11 @@ The ACL 2025 Student Research Workshop (SRW) is a forum to bring together studen
 The workshop’s goal is to aid students at multiple stages of their education, including highschool, undergraduate, MSc/MA, junior and senior PhD students, in getting familiar with conducting and presenting their research.
 
 We are recruiting mentors to give feedback and guidance on student papers! (It will begin in May, 2025,
-More Information [here](https://acl2025-srw.github.io/mentoring).) Please fill out the [form](https://docs.google.com/forms/d/e/1FAIpQLScX5CVH3o5_cSvuJvNZJADX1_Mw6PeOu5Mm6tLifQCBNHHZcA/viewform) if you are interested!
+More Information [here]({{ '/mentoring' | relative_url }}).) Please fill out the [form](https://docs.google.com/forms/d/e/1FAIpQLScX5CVH3o5_cSvuJvNZJADX1_Mw6PeOu5Mm6tLifQCBNHHZcA/viewform) if you are interested!
 
 Also, we are seeking reviewers. If you are interested, please fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfHqPd2XH23iTxnvkNA5nNamKVbtQSDF-ZhTbKZvM1ZKVSXrA/viewform).
 
-Check our [website](https://acl2025-srw.github.io/) and follow us on [X/Twitter](https://x.com/acl_srw) for the latest updates!
+Check our [website]({{ '/' | relative_url }}) and follow us on [X/Twitter](https://x.com/acl_srw) for the latest updates!
 
 ## General Rules for Submission
 
