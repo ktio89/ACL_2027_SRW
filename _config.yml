@@ -20,10 +20,10 @@ theme: jekyll-theme-cayman
 # Site Settings
 locale                   : "en"
 baseurl                  : "/ACL_2027_SRW"
-title                    : "ACL Student Research Workshop (SRW) 2025"
+title                    : "ACL Student Research Workshop (SRW) 2027"
 title_separator          : "-"
 name                     : "ACL"
-description              : "In conjunction with ACL 2025 in Vienna, Austria" 
+tagline                  : "Kyoto, Japan · August 17–22, 2027 (ACL conference)"
 breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
 comments:
@@ -59,10 +59,9 @@ naver_site_verification  :
 # Includes an icon in the footer for each username you enter
 footer-links:
   dribbble:
-  email: acl.2025.srw@gmail.com
-  github: acl2025-srw
-  twitter: acl_srw
+  github: ktio89/ACL_2027_SRW
   
 
 exclude:
   - "sponsors copy.md"
+  - accepted.md

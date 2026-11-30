@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Call For Papers: ACL 2025 Student Research Workshop"
+title: "Call For Papers: ACL 2027 Student Research Workshop"
 permalink: /cfp
 order : 1
 
@@ -8,35 +8,30 @@ order : 1
 
 # Call for Papers
 
-Student Research Workshop co-located with ACL 2025 in Vienna, Austria.
+Student Research Workshop co-located with ACL 2027 in Kyoto, Japan.
 
-Main Conference: July 27 to August 1, 2025
+Main conference: August 20–22, 2027 ([ACL 2027 schedule](https://2027.aclweb.org/)).
 
-***Paper Submission Deadline: May 18th, 2025***
+**SRW paper submission deadline:** TBA
 
-Submission link for the workshop is now available [here](https://openreview.net/group?id=aclweb.org/ACL/2025/SRW&referrer=%5BHomepage%5D(%2F)#tab-recent-activity)
+**SRW submission link:** TBA
 
 ## About the Student Research Workshop
 
-The ACL 2025 Student Research Workshop (SRW) is a forum to bring together students investigating various areas of Computational Linguistics, Natural Language Processing and Machine Learning. The workshop provides an excellent opportunity for participants to present their work and to receive mentorship and valuable feedback from the international research community.
+The ACL 2027 Student Research Workshop (SRW) is a forum to bring together students investigating various areas of Computational Linguistics, Natural Language Processing and Machine Learning. The workshop provides an excellent opportunity for participants to present their work and to receive mentorship and valuable feedback from the international research community.
 
 The workshop’s goal is to aid students at multiple stages of their education, including highschool, undergraduate, MSc/MA, junior and senior PhD students, in getting familiar with conducting and presenting their research.
 
-We are recruiting mentors to give feedback and guidance on student papers! (It will begin in May, 2025,
-More Information [here]({{ '/mentoring' | relative_url }}).) Please fill out the [form](https://docs.google.com/forms/d/e/1FAIpQLScX5CVH3o5_cSvuJvNZJADX1_Mw6PeOu5Mm6tLifQCBNHHZcA/viewform) if you are interested!
-
-Also, we are seeking reviewers. If you are interested, please fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfHqPd2XH23iTxnvkNA5nNamKVbtQSDF-ZhTbKZvM1ZKVSXrA/viewform).
-
-Check our [website]({{ '/' | relative_url }}) and follow us on [X/Twitter](https://x.com/acl_srw) for the latest updates!
-
 ## General Rules for Submission
+
+These guidelines are based on the previous edition. The final ACL 2027 SRW submission requirements are TBA.
 
 We invite papers in two different categories:
 
 - Thesis Proposals: This category is appropriate for PhD students who have decided on a thesis topic and wish to get feedback on their proposal and broader ideas for their continuing work.
-- Research Papers: Papers in this category can describe completed work, or work in progress with preliminary results. For these papers, the first author **MUST BE** a current student (high school, graduate, or undergraduate). Topics of interest for the SRW are the same as for the main <a href="https://2025.aclweb.org/calls/main_conference_papers/">ACL 2025 conference</a>.
+- Research Papers: Papers in this category can describe completed work, or work in progress with preliminary results. For these papers, the first author **MUST BE** a current student (high school, graduate, or undergraduate). Topics of interest for the SRW are the same as for the main <a href="https://2027.aclweb.org/calls/main/">ACL 2027 conference</a>.
 
-Submissions (in both categories) may be archival or non-archival, based on the wish of the authors. All archival papers will be published in the ACL 2025 SRW Proceedings. Non-archival papers may be submitted to any venue in the future except for another SRW. <u>Please note that submissions marked as non-archival cannot be changed to archival after acceptance</u>.
+Submissions (in both categories) may be archival or non-archival, based on the wish of the authors. Archival papers appear in the SRW proceedings. Non-archival papers may be submitted to any venue in the future except for another SRW. <u>Please note that submissions marked as non-archival cannot be changed to archival after acceptance</u>.
 
 ## Why Submit to ACL SRW?
 
@@ -52,32 +47,27 @@ All accepted papers and thesis proposals will be presented either as oral presen
 
 The SRW offers students the opportunity to receive feedback prior to submitting their work for review. The goal of the pre-submission mentorship program is to improve the quality of writing and presentation of the student's work, not to critique the work itself. Participation is optional but encouraged. The pre-submission mentorship is not anonymous.
 
-Students wishing to participate in the pre-submission mentorship must submit their paper draft by filling this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSecnxBYtvjJnZ2NdvAxB84q6RRBK97pbUXsaj14AdOC71ZLTA/viewform?pli=1) by March 27, 2025.
+Mentorship application link: TBA.
 
 Note that even though the mentoring is not done anonymously, the paper needs to be anonymized. We will check for the formality of the paper including formatting before we match it with mentors.
 
-The participants will be assigned a mentor who will review and will provide feedback within four weeks. This mentor will not be the same person who will review the final submission. The feedback will be in the form of guidelines and suggestions to improve the overall writing, which should ideally be incorporated before the actual submission deadline.
+The participants will be assigned a mentor who will review and provide feedback. This mentor will not be the same person who will review the final submission. The feedback will be in the form of guidelines and suggestions to improve the overall writing, which should ideally be incorporated before the actual submission deadline.
 
 You CAN submit a paper at the SRW submission deadline even if you did not participate in the pre-submission mentoring. If you did submit a draft for pre-submission mentoring, you will need to make a new submission for the final version of the paper. The submission website will have separate tracks for pre-submission mentorship and the final paper submission.
 
 
 ## Important Dates
 
-- Pre-submission mentoring deadline: March 27, 2025
-
-- Pre-submission feedback: May 1, 2025
-
-- Paper submission deadline: May 18, 2025
-
-- Review deadline: June 6, 2025
-
-- Acceptance notifications: June 21, 2025
-
-- Camera-ready deadline: July 1, 2025
-
-- ACL 2025 conference dates: July 27-Aug 1st, 2025
-
-All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")
+| SRW milestone | Date |
+| --- | --- |
+| Pre-submission mentoring deadline | TBA |
+| Pre-submission feedback | TBA |
+| Paper submission deadline | TBA |
+| Review deadline | TBA |
+| Acceptance notifications | TBA |
+| Camera-ready deadline | TBA |
+| Author registration deadline | TBA |
+| SRW sessions | TBA |
 
 ## Submission Requirements
 
@@ -130,17 +120,6 @@ This policy only applies to cases involving intentional adversarial techniques. 
 
 For full details, refer to the [official ACL Publication Ethics page](https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics#Co-ordinated_disclosure).
 
-## Grants
+## Grants and Visa
 
-We expect to have grants to offset some portion of students' travel, conference registration, and accommodation expenses. Further details will be posted on the SRW website.
-To contact the organizers of the workshop, please email us at: [acl.2025.srw@gmail.com](mailto:acl.2025.srw@gmail.com)
-
-## Visa
-
-For visa information please check the [ACL 2025 page](https://2025.aclweb.org/venue/visa/).
-
-## Student Research Workshop Chairs
-
-- [Zhu Liu](https://juniperliuzhu.netlify.app/), Tsinghua University (China)
-- [Mingyang Wang](https://mingyang-wang26.github.io/), LMU Munich (Germany)
-- [Jin Zhao](https://jinzhao3611.github.io/), Brandeis University (USA)
+See [Travel and Grants]({{ '/travel_grant' | relative_url }}).
