@@ -143,9 +143,10 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 .main-content a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 
 .header-menu {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
+  position: relative;
+  grid-area: menu;
+  align-self: center;
+  justify-self: end;
   z-index: 2;
   text-align: left;
 }
@@ -178,17 +179,29 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 .header-menu a:hover,
 .header-menu a:focus-visible { color: var(--purple); background: var(--lavender); }
 
-.page-header { position: relative; color: #fff; text-align: center; background-color: var(--purple); background-image: linear-gradient(120deg, #351563, #612b96 52%, #2446a3); }
-@media screen and (min-width: 64em) { .page-header { padding: 3rem 6rem 2.4rem; } }
-@media screen and (min-width: 42em) and (max-width: 64em) { .page-header { padding: 4rem 4rem 2rem; } }
-@media screen and (max-width: 42em) { .page-header { padding: 4.25rem 1rem 1.65rem; } }
+.page-header {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr) 6rem;
+  grid-template-areas: ". title menu" "tagline tagline tagline";
+  align-items: center;
+  column-gap: 0.5rem;
+  color: #fff; text-align: center; background-color: var(--purple); background-image: linear-gradient(120deg, #351563, #612b96 52%, #2446a3);
+  padding: 3rem 1rem 2.4rem;
+}
+@media screen and (max-width: 42em) {
+  .page-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "title menu" "tagline tagline";
+    padding: 2rem 1rem 1.65rem;
+  }
+}
 
-.project-name { margin-top: 0; margin-bottom: 0.1rem; }
+.project-name { grid-area: title; margin: 0; }
 @media screen and (min-width: 64em) { .project-name { font-size: 3.25rem; } }
 @media screen and (min-width: 42em) and (max-width: 64em) { .project-name { font-size: 2.25rem; } }
 @media screen and (max-width: 42em) { .project-name { font-size: 1.75rem; } }
 
-.page-header .project-tagline { margin-top: 0.85rem; margin-bottom: 0; font-weight: normal; color: #e5e8ff; }
+.page-header .project-tagline { grid-area: tagline; margin-top: 0.85rem; margin-bottom: 0; font-weight: normal; color: #e5e8ff; }
 @media screen and (min-width: 64em) { .project-tagline { font-size: 1.25rem; } }
 @media screen and (min-width: 42em) and (max-width: 64em) { .project-tagline { font-size: 1.15rem; } }
 @media screen and (max-width: 42em) { .project-tagline { font-size: 1rem; } }
