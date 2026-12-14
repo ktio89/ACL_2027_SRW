@@ -18,7 +18,7 @@ order: 1
       <tr><th scope="row">Camera-ready due</th><td><time datetime="2027-06-19">Jun 19 (Sat), 2027</time></td></tr>
       <tr><th scope="row">Grant application submission due</th><td><time datetime="2027-06-19">Jun 19 (Sat), 2027</time></td></tr>
       <tr><th scope="row">Grant application notification</th><td><time datetime="2027-07-01">Jul 1 (Thu), 2027</time></td></tr>
-      <tr><th scope="row">Workshop</th><td>August 20–22, 2027 (with the ACL main conference)</td></tr>
+      <tr><th scope="row">Workshop</th><td>August 20–22 (Fri–Sun), 2027 (with the ACL main conference)</td></tr>
     </tbody>
   </table>
 </aside>
