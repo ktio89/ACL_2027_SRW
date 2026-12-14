@@ -63,5 +63,4 @@ footer-links:
   
 
 exclude:
-  - "sponsors copy.md"
   - accepted.md

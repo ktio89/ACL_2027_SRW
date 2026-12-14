@@ -5,24 +5,6 @@ permalink: /
 order: 1
 ---
 
-<aside class="welcome-dates" aria-labelledby="important-dates">
-  <h2 id="important-dates">Important Dates</h2>
-  <p class="deadline-time"><em>All deadlines are calculated at 11:59 pm UTC−12 (“anywhere on Earth”).</em></p>
-  <table aria-labelledby="important-dates">
-    <tbody>
-      <tr><th scope="row">Pre-submission mentorship application</th><td><time datetime="2027-03-18">Mar 18 (Thu), 2027</time></td></tr>
-      <tr><th scope="row">Pre-submission mentorship feedback</th><td><time datetime="2027-04-08">Apr 8 (Thu), 2027</time></td></tr>
-      <tr><th scope="row">Submission deadline</th><td><time datetime="2027-04-29">Apr 29 (Thu), 2027</time></td></tr>
-      <tr><th scope="row">ARR commitment deadline</th><td><time datetime="2027-05-27">May 27 (Thu), 2027</time></td></tr>
-      <tr><th scope="row">Acceptance notification</th><td><time datetime="2027-06-05">Jun 5 (Sat), 2027</time></td></tr>
-      <tr><th scope="row">Camera-ready due</th><td><time datetime="2027-06-19">Jun 19 (Sat), 2027</time></td></tr>
-      <tr><th scope="row">Grant application submission due</th><td><time datetime="2027-06-19">Jun 19 (Sat), 2027</time></td></tr>
-      <tr><th scope="row">Grant application notification</th><td><time datetime="2027-07-01">Jul 1 (Thu), 2027</time></td></tr>
-      <tr><th scope="row">Workshop</th><td>August 20–22 (Fri–Sun), 2027 (with the ACL main conference)</td></tr>
-    </tbody>
-  </table>
-</aside>
-
 # Welcome to ACL SRW 2027!
 
 <p style="color: #b00020;"><strong>This website is under construction. All information is preliminary and has yet to be confirmed.</strong></p>

@@ -5,14 +5,68 @@ permalink: /travel_grant
 order : 1
 ---
 
-# Travel and Grants
+# SRW Grant Application Guideline
 
-| SRW grant milestone | Date |
-| --- | --- |
-| Application opens | TBA |
-| Application deadline | TBA |
-| Notification of results | TBA |
+The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are TBA.
 
-**Grant eligibility, application form, and award details:** TBA.
 
-**Visa and invitation letter details:** TBA. See the [ACL 2027 conference website](https://2027.aclweb.org/) for conference updates.
+We invite students to apply for the SRW Grant, which provides financial assistance to support participation in the Student Research Workshop (SRW). The grant may cover registration fees and/or travel and accommodation expenses.
+
+---
+
+## Priority Consideration
+
+Priority will be given to applicants who meet **one or more** of the following criteria:
+
+- Students whose paper has been accepted and who are the **first author**
+- Students who will be presenting a paper at the SRW (**oral presentations** will be prioritized over posters)
+- Each paper provides funding for only **one** author
+- Students from **developing countries** or **marginalized communities**
+- **First-time attendees** of the conference
+- Students who have **not received any other grants**, such as D&I Subsidies
+
+---
+
+## Application Instructions
+
+Applicants must complete the **SRW Grant Application Form** and upload a **statement letter** (compulsory) and justification materials (optional) by: **{{ site.data.srw_dates.grant_application.date | date: "%B %-d, %Y" }}, 23:59 AoE**. Application form: TBA.
+
+### What to Submit
+
+In the form, you will be asked to:
+
+- Provide your **basic personal and academic information**
+- Upload **PDF file(s)** that includes:
+  - A **personal statement letter**  explaining your situation and motivation
+  - **Justification materials**, such as a **financial statement letter** if applicable (Optional)
+
+The file must be named as:
+
+`[Applicant_NAME]_[Submission_ID]_[StatementLetter/JusificationMaterial].pdf` (e.g., `Bob_10_StatementLetter.pdf`)
+
+Late or incomplete submissions will **not** be considered.
+
+---
+
+## Notification
+
+All applicants will be notified of the results by:
+
+**🗓️ {{ site.data.srw_dates.grant_notification.date | date: "%B %-d, %Y" }}, 23:59 AoE**
+
+Please be patient — every applicant will receive an email notification, **regardless of the outcome**.
+
+---
+
+## Subsidy Details
+
+We offer financial assistance for:
+
+- **Registration fees** and/or
+- **Travel and accommodation expenses** (for in-person attendees)
+
+The number of grants awarded and the amount of funding provided will depend on the total number of applicants and the available budget.
+
+---
+
+If you have any questions, please feel free to reach out to the organizing committee.

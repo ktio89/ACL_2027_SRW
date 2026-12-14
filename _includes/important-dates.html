@@ -1,0 +1,15 @@
+<aside class="welcome-dates" aria-labelledby="important-dates">
+  <h2 id="important-dates">Important Dates</h2>
+  <p class="deadline-time"><em>All deadlines are calculated at 11:59 pm UTC−12 (“anywhere on Earth”).</em></p>
+  <table aria-labelledby="important-dates">
+    <tbody>
+      {% for entry in site.data.srw_dates %}
+      {% assign milestone = entry[1] %}
+      <tr>
+        <th scope="row">{{ milestone.label }}</th>
+        <td>{% if milestone.date %}<time datetime="{{ milestone.date }}">{{ milestone.date | date: "%b %-d (%a), %Y" }}</time>{% else %}{{ milestone.display }}{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</aside>
