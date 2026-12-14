@@ -8,8 +8,8 @@ permalink: /posters
 
 ## In-person Posters
 
-TBA.
+<mark class="pending-info">TBA</mark>.
 
 ## Virtual Posters
 
-TBA.
+<mark class="pending-info">TBA</mark>.

@@ -27,7 +27,7 @@ Priority will be given to applicants who meet **one or more** of the following c
 
 ## Application Instructions
 
-Applicants must complete the **SRW Grant Application Form** and upload a **statement letter** (compulsory) and justification materials (optional) by: **{{ site.data.srw_dates.grant_application.date | date: "%B %-d, %Y" }}, 23:59 AoE**. Application form: TBA.
+Applicants must complete the **SRW Grant Application Form** and upload a **statement letter** (compulsory) and justification materials (optional) by: **{{ site.data.srw_dates.grant_application.date | date: "%B %-d, %Y" }}, 23:59 AoE**. Application form: <mark class="pending-info">TBA</mark>.
 
 ### What to Submit
 

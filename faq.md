@@ -14,7 +14,7 @@ __A:__ Yes, as long as the other venues follow a similar double-submission polic
 __A:__ For papers submitted to the ACL main conference, please note that according to the ACL policy, authors are not permitted to submit the same work to another archival venue (such as SRW) while the paper is under review, committed, or awaiting a decision. See more [here](https://aclrollingreview.org/organizers).
 
 #### Q: If accepted, can a paper be published in the proceedings, even if it the student cannot take part at the workshop?
-__A:__ See [Travel and Grants]({{ '/travel_grant' | relative_url }}) for grant information. Remote presentation arrangements are TBA.
+__A:__ See [Travel and Grants]({{ '/travel_grant' | relative_url }}) for grant information. Remote presentation arrangements are <mark class="pending-info">TBA</mark>.
 
 #### Q: If a paper submitted to the conference is rejected, can it still submit to the SRW?
 __A:__ See the [Call for Papers]({{ '/cfp' | relative_url }}) for eligibility. Direct submissions are due **{{ site.data.srw_dates.submission.date | date: "%B %-d, %Y" }}**.
@@ -38,12 +38,12 @@ Yes! Please make sure you submit your work again to the workshop in order to hav
 Yes, a systematic literature survey is suitable for submission to the ACL SRW, provided the master's student is listed as the first author.
 
 #### Q: When can I commit an ARR paper?
-__A:__ Commit by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}**. Use [ARR Commitment on OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_ARR_Commitment). Eligible ARR rounds are TBA.
+__A:__ Commit by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}**. Use [ARR Commitment on OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_ARR_Commitment). Eligible ARR rounds are <mark class="pending-info">TBA</mark>.
 
 #### Q: If I have a paper that has been reviewed by different rounds of ARR, do I have to use the latest ARR review for commitment to ACL SRW 2027, or can I choose to commit the reviews from a previous round?
-__A:__ The policy on choosing between eligible ARR reviews is TBA.
+__A:__ The policy on choosing between eligible ARR reviews is <mark class="pending-info">TBA</mark>.
 
 #### Q: In case the student author is unable to attend due to university examinations, is it possible for the equally contributing other author to apply for the travel grant?
-__A:__ Grant eligibility for co-authors is TBA.
+__A:__ Grant eligibility for co-authors is <mark class="pending-info">TBA</mark>.
 
 Organizer email: [{{ site.email }}](mailto:{{ site.email }}).

@@ -7,4 +7,4 @@ order : 1
 
 # Accepted Papers
 
-**Acceptance notifications and accepted papers:** TBA.
+**Acceptance notifications and accepted papers:** <mark class="pending-info">TBA</mark>.

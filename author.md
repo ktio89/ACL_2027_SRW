@@ -7,7 +7,7 @@ order : 1
 
 # Author Guidelines
 
-The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are TBA.
+The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are <mark class="pending-info">TBA</mark>.
 
 The ACL has released policies for submission, review and citation. Accompanying these are guidelines for authors. ACL SRW 2027 will adhere to these policies and guidelines. Submissions should:
 
@@ -89,4 +89,4 @@ The style guidelines are specified under Submission Requirements in the [Call fo
 
 ## Paper Submission
 
-Submission links: TBA. See the [Call for Papers]({{ '/cfp' | relative_url }}) for direct submission and ARR commitment. Camera-ready materials are due **{{ site.data.srw_dates.camera_ready.date | date: "%B %-d, %Y" }}**.
+Submission links: <mark class="pending-info">TBA</mark>. See the [Call for Papers]({{ '/cfp' | relative_url }}) for direct submission and ARR commitment. Camera-ready materials are due **{{ site.data.srw_dates.camera_ready.date | date: "%B %-d, %Y" }}**.
