@@ -17,8 +17,6 @@ We will update this site when new information is available (Last update: 2026.12
 
 Contact us via email at **[email TBA]** for any questions.
 
----
-
 ## News
 
 Dec 11, 2026: SRW website is launched.
