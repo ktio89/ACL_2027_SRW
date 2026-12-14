@@ -21,6 +21,24 @@ Contact us via email at **[email TBA]** for any questions.
 
 Dec 11, 2026: SRW website is launched.
 
+<section class="home-chairs" aria-labelledby="chairs">
+  <h2 id="chairs">Chairs</h2>
+  <ul class="chair-list">
+    <li>
+      <img src="https://emrecanacikgoz.github.io/imgs/emrecan.jpg" alt="Portrait of Emre Can Acikgoz" width="144" height="144" loading="lazy">
+      <a href="https://emrecanacikgoz.github.io/">Emre Can Acikgoz</a>
+    </li>
+    <li>
+      <img src="https://2027.aclweb.org/assets/images/committee/kai_tzu-iunn_ong.jpg" alt="Portrait of Kai Tzu-iunn Ong" width="144" height="144" loading="lazy">
+      <a href="https://ktio89.github.io/">Kai Tzu-iunn Ong</a>
+    </li>
+    <li>
+      <img src="https://2027.aclweb.org/assets/images/committee/vera_neplenbroek.jpg" alt="Portrait of Vera Neplenbroek" width="144" height="144" loading="lazy">
+      <a href="https://veranep.github.io/">Vera Neplenbroek</a>
+    </li>
+  </ul>
+</section>
+
 ## Anti-Harassment Policy
 {: .welcome-policy }
 

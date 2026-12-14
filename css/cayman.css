@@ -229,6 +229,26 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 .main-content .welcome-dates th,
 .main-content .welcome-dates td { padding: 0.55rem 0.65rem; vertical-align: top; }
 .main-content .welcome-dates th { width: 54%; text-align: left; }
+.home-chairs { clear: both; padding-top: 2rem; }
+.home-chairs h2:first-child { margin-top: 0; }
+.chair-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 1.5rem;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+.chair-list img {
+  display: block;
+  width: 9rem;
+  height: 9rem;
+  margin: 0 auto 0.6rem;
+  border-radius: 0.4rem;
+  object-fit: cover;
+  object-position: center 30%;
+}
+.chair-list a { font-weight: 700; }
 .welcome-policy { clear: both; }
 
 @media screen and (min-width: 56em) {
