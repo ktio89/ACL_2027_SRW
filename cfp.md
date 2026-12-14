@@ -10,23 +10,6 @@ order : 1
 
 Student Research Workshop co-located with ACL 2027 in Kyoto, Japan.
 
-
-## Important Dates
-{: #cfp-important-dates }
-
-- Pre-Submission Mentorship Deadline: {{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}
-- Pre-Submission Mentorship Feedback: {{ site.data.srw_dates.mentorship_feedback.date | date: "%B %-d, %Y" }}
-- Direct Submission Deadline: {{ site.data.srw_dates.submission.date | date: "%B %-d, %Y" }}
-- ARR Commitment Deadline: {{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}
-- Acceptance Notification: {{ site.data.srw_dates.acceptance.date | date: "%B %-d, %Y" }}
-- Camera ready: {{ site.data.srw_dates.camera_ready.date | date: "%B %-d, %Y" }}
-- Grant Application Submission: {{ site.data.srw_dates.grant_application.date | date: "%B %-d, %Y" }}
-- Grant Application Notification: {{ site.data.srw_dates.grant_notification.date | date: "%B %-d, %Y" }}
-- ACL 2027 Conference Dates: August 17–22, 2027
-- SRW Workshop: {{ site.data.srw_dates.workshop.display }}
-
-All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")
-
 Submission link for the pre-submission mentorship program: TBA.
 
 ## About the Student Research Workshop
