@@ -195,9 +195,9 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
   margin-bottom: 1.5rem;
   border: 1px solid var(--line);
   border-radius: 0.3rem;
-  font-size: 1rem;
+  font-size: 0.9rem;
 }
-.main-content .welcome-dates h2 { margin: 0 0 0.5rem; text-align: center; }
+.main-content .welcome-dates h2 { margin: 0 0 0.5rem; font-size: 1.8rem; text-align: center; }
 .welcome-dates .deadline-time { text-align: center; }
 .main-content .welcome-dates table { display: table; word-break: normal; }
 .main-content .welcome-dates th,
