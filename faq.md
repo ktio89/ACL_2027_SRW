@@ -7,8 +7,6 @@ order : 1
 
 # Frequently Asked Questions
 
-The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are TBA.
-
 #### Q: Can I submit my non-archival accepted paper in other venues?
 __A:__ Yes, as long as the other venues follow a similar double-submission policy. We refer authors to the detailed requirements outlined in our [Author Guidelines]({{ '/author' | relative_url }}).
 
