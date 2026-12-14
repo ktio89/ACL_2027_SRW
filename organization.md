@@ -6,14 +6,16 @@ permalink: /organization
 
 # Organization
 
-## Student Chairs
+## Student Research Workshop Chairs
 
-TBA.
+{% include organization-profiles.html people=site.data.srw_organization.chairs show_affiliations=true %}
 
-## Faculty Advisors
+## Student Research Workshop Faculty Advisors
 
-TBA.
+{% include organization-profiles.html people=site.data.srw_organization.advisors show_affiliations=true %}
 
 ## Contact
 
 Organizer email: TBA.
+
+[ACL 2027 Organizing Committee](https://2027.aclweb.org/organization/)

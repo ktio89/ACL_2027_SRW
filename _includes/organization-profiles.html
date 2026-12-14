@@ -1,0 +1,13 @@
+<ul class="chair-list">
+  {% for person in include.people %}
+  <li>
+    {% if person.photo %}
+    <img src="{{ person.photo }}" alt="Portrait of {{ person.name | escape }}" width="144" height="144" loading="lazy">
+    {% endif %}
+    <a href="{{ person.website }}">{{ person.name | escape }}</a>
+    {% if include.show_affiliations %}
+    <div>{{ person.affiliation | escape }}</div>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>

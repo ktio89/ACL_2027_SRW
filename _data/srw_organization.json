@@ -1,0 +1,35 @@
+{
+  "chairs": [
+    {
+      "name": "Emre Can Acikgoz",
+      "website": "https://emrecanacikgoz.github.io/",
+      "photo": "https://emrecanacikgoz.github.io/imgs/emrecan.jpg",
+      "affiliation": "University of Illinois Urbana-Champaign"
+    },
+    {
+      "name": "Kai Tzu-iunn Ong",
+      "website": "https://ktio89.github.io/",
+      "photo": "https://2027.aclweb.org/assets/images/committee/kai_tzu-iunn_ong.jpg",
+      "affiliation": "Yonsei University"
+    },
+    {
+      "name": "Vera Neplenbroek",
+      "website": "https://veranep.github.io/",
+      "photo": "https://2027.aclweb.org/assets/images/committee/vera_neplenbroek.jpg",
+      "affiliation": "University of Amsterdam"
+    }
+  ],
+  "advisors": [
+    {
+      "name": "Yun-Nung (Vivian) Chen",
+      "website": "https://www.csie.ntu.edu.tw/~yvchen/",
+      "affiliation": "National Taiwan University"
+    },
+    {
+      "name": "Dong Nguyen",
+      "website": "https://www.dongnguyen.nl/",
+      "photo": "https://2027.aclweb.org/assets/images/committee/dong_nguyen.jpg",
+      "affiliation": "Utrecht University"
+    }
+  ]
+}
