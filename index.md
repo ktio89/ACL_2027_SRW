@@ -11,8 +11,6 @@ The ACL 2027 Student Research Workshop (SRW) will be held in conjunction with [A
 
 The workshop’s goal is to aid students at multiple stages of their education, including highschool, undergraduate, MSc/MA, junior and senior PhD students, in getting familiar with conducting and presenting their research.
 
-We will update this site when new information is available (Last update: 2026.12.01).
-
 Contact us via email at [{{ site.email }}](mailto:{{ site.email }}) for any questions.
 
 ## News
