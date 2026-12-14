@@ -7,8 +7,6 @@ order : 1
 
 # SRW Grant Application Guideline
 
-The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are TBA.
-
 
 We invite students to apply for the SRW Grant, which provides financial assistance to support participation in the Student Research Workshop (SRW). The grant may cover registration fees and/or travel and accommodation expenses.
 
