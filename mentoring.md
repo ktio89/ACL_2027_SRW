@@ -21,7 +21,7 @@ You CAN submit a paper at the SRW submission deadline even if you did not partic
 
 **Feedback date:** {{ site.data.srw_dates.mentorship_feedback.date | date: "%B %-d, %Y" }}.
 
-**Application link:** TBA.
+**Application link:** [OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_Pre-submission_Mentorship).
 
 ## Mentorship Program Policy
 * The SRW mentorship program aims to support **students**. It is not an appropriate venue for solicitation of any kind. Any further attempts to do so will result in a **permanent ban** from submission to the student research workshop.
