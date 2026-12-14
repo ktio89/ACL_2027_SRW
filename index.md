@@ -15,7 +15,7 @@ The workshop’s goal is to aid students at multiple stages of their education, 
 
 We will update this site when new information is available (Last update: 2026.12.01).
 
-Contact us via email at **[email TBA]** for any questions.
+Contact us via email at [{{ site.email }}](mailto:{{ site.email }}) for any questions.
 
 ## News
 

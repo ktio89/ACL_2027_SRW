@@ -67,4 +67,4 @@ The number of grants awarded and the amount of funding provided will depend on t
 
 ---
 
-If you have any questions, please feel free to reach out to the organizing committee.
+If you have any questions, please feel free to reach out to the organizing committee at [{{ site.email }}](mailto:{{ site.email }}).

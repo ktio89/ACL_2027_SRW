@@ -16,6 +16,6 @@ permalink: /organization
 
 ## Contact
 
-Organizer email: TBA.
+Organizer email: [{{ site.email }}](mailto:{{ site.email }}).
 
 [ACL 2027 Organizing Committee](https://2027.aclweb.org/organization/)

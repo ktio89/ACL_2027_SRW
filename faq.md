@@ -46,4 +46,4 @@ __A:__ The policy on choosing between eligible ARR reviews is TBA.
 #### Q: In case the student author is unable to attend due to university examinations, is it possible for the equally contributing other author to apply for the travel grant?
 __A:__ Grant eligibility for co-authors is TBA.
 
-Organizer email: TBA.
+Organizer email: [{{ site.email }}](mailto:{{ site.email }}).
