@@ -179,7 +179,7 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 }
 
 .page-header {
-  color: #fff; text-align: center; background-color: #472774; background-image: linear-gradient(120deg, #472774, #713ba5 52%, #3557b2);
+  color: #fff; text-align: center; background-color: #583987; background-image: linear-gradient(120deg, #583987, #804db3 52%, #4868bf);
   padding: 2.5rem 1rem 1.9rem;
 }
 @media screen and (max-width: 42em) {
