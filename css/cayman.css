@@ -127,6 +127,7 @@
 * { box-sizing: border-box; }
 
 :root {
+  font-size: 95%;
   --purple: #52258a;
   --blue: #2446a3;
   --ink: #292545;
@@ -135,7 +136,7 @@
   --line: #d8d4ef;
 }
 
-html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.5; color: var(--ink); }
+html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 1rem; line-height: 1.5; color: var(--ink); }
 
 .main-content a { color: var(--blue); text-decoration: none; }
 .main-content a:hover { color: var(--purple); text-decoration: underline; }
