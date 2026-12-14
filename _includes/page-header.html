@@ -1,6 +1,7 @@
 <nav class="site-nav" aria-label="Main navigation">
   <ul>
     <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Welcome</a></li>
+    <li><a href="{{ '/why-srw' | relative_url }}"{% if page.url == '/why-srw' %} aria-current="page"{% endif %}>Why SRW?</a></li>
     <li><a href="{{ '/schedule' | relative_url }}"{% if page.url == '/schedule' %} aria-current="page"{% endif %}>Program</a></li>
     <li><a href="{{ '/cfp' | relative_url }}"{% if page.url == '/cfp' %} aria-current="page"{% endif %}>Call for Papers</a></li>
     <li><a href="{{ '/author' | relative_url }}"{% if page.url == '/author' %} aria-current="page"{% endif %}>Author Guidelines</a></li>
