@@ -11,9 +11,23 @@ order : 1
 Student Research Workshop co-located with ACL 2027 in Kyoto, Japan.
 
 
-See the Important Dates table for the 2027 SRW timeline.
+## Important Dates
+{: #cfp-important-dates }
 
-The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are TBA.
+- Pre-Submission Mentorship Deadline: {{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}
+- Pre-Submission Mentorship Feedback: {{ site.data.srw_dates.mentorship_feedback.date | date: "%B %-d, %Y" }}
+- Direct Submission Deadline: {{ site.data.srw_dates.submission.date | date: "%B %-d, %Y" }}
+- ARR Commitment Deadline: {{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}
+- Acceptance Notification: {{ site.data.srw_dates.acceptance.date | date: "%B %-d, %Y" }}
+- Camera ready: {{ site.data.srw_dates.camera_ready.date | date: "%B %-d, %Y" }}
+- Grant Application Submission: {{ site.data.srw_dates.grant_application.date | date: "%B %-d, %Y" }}
+- Grant Application Notification: {{ site.data.srw_dates.grant_notification.date | date: "%B %-d, %Y" }}
+- ACL 2027 Conference Dates: August 17–22, 2027
+- SRW Workshop: {{ site.data.srw_dates.workshop.display }}
+
+All deadlines are 11:59PM UTC-12:00 ("anywhere on Earth")
+
+Submission link for the pre-submission mentorship program: TBA.
 
 ## About the Student Research Workshop
 
@@ -82,17 +96,15 @@ The SRW invites papers on topics related to computational linguistics, including
 
 The SRW offers students the opportunity to receive feedback prior to submitting their work for review. The goal of the pre-submission mentorship program is to improve the quality of writing and presentation of the student's work, not to critique the work itself. Participation is optional but encouraged. The pre-submission mentorship is not anonymous.
 
-Students wishing to participate in the pre-submission mentorship must submit their paper draft through OpenReview by **{{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}**. Application link: TBA.
+Students wishing to participate in the pre-submission mentorship must submit their paper draft through OpenReview (link: TBA) by {{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}.
 
 Note that even though the mentoring is not done anonymously, the paper needs to be anonymized. We will check for the formality of the paper including formatting before we match it with mentors.
 
-The participants will be assigned a mentor who will review and provide feedback by **{{ site.data.srw_dates.mentorship_feedback.date | date: "%B %-d, %Y" }}**. This mentor will not be the same person who will review the final submission. The feedback will be in the form of guidelines and suggestions to improve the overall writing, which should ideally be incorporated before the actual submission deadline.
+The participants will be assigned a mentor who will review and will provide feedback by {{ site.data.srw_dates.mentorship_feedback.date | date: "%B %-d, %Y" }}. This mentor will not be the same person who will review the final submission. The feedback will be in the form of guidelines and suggestions to improve the overall writing, which should ideally be incorporated before the actual submission deadline.
 
 You CAN submit a paper at the SRW submission deadline even if you did not participate in the pre-submission mentoring. If you did submit a draft for pre-submission mentoring, you will need to make a new submission for the final version of the paper. The submission website will have separate tracks for pre-submission mentorship and the final paper submission.
 
 ## How to submit
-
 There are two routes for paper submission:
-
-* **Direct submission**: Papers should be submitted through OpenReview by **{{ site.data.srw_dates.submission.date | date: "%B %-d, %Y" }}**. Submission link: TBA. Each paper will receive a minimum of three reviews. The review process will be double-blind. Reviewers will not see authors, authors will not see reviewers. Reviews and submissions will not be made publicly visible.
-* **ACL Rolling Review (ARR) Papers**: Papers which have already been reviewed through the ACL Rolling Review (ARR) system can be committed to ACL SRW 2027 by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}**. These papers will not be re-reviewed. Program Chairs will make acceptance decisions based on the ARR reviews and meta-reviews. ARR papers should be committed through OpenReview. When making a new submission, you will be able to specify the details of the ARR paper that you want to commit, including the OpenReview ID of your paper. Commitment link and eligible ARR rounds: TBA.
+* **Direct submission**: Papers should be submitted through OpenReview (link: TBA). Each paper will receive a minimum of three reviews. The review process will be double-blind. Reviewers will not see authors, authors will not see reviewers. Reviews and submissions will not be made publicly visible.
+* **ACL Rolling Review (ARR) Papers**: Papers which have already been reviewed through the ACL Rolling Review (ARR) system can be committed to ACL 2027. These papers will not be re-reviewed. Program Chairs will make acceptance decisions based on the ARR reviews and meta-reviews. ARR papers should be committed through OpenReview (link: TBA). When making a new submission, you will be able to specify the details of the ARR paper that you want to commit, including the openreview ID of your paper.
