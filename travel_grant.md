@@ -10,7 +10,6 @@ order : 1
 
 We invite students to apply for the SRW Grant, which provides financial assistance to support participation in the Student Research Workshop (SRW). The grant may cover registration fees and/or travel and accommodation expenses.
 
----
 
 ## Priority Consideration
 
@@ -23,7 +22,6 @@ Priority will be given to applicants who meet **one or more** of the following c
 - **First-time attendees** of the conference
 - Students who have **not received any other grants**, such as D&I Subsidies
 
----
 
 ## Application Instructions
 
@@ -44,7 +42,6 @@ The file must be named as:
 
 Late or incomplete submissions will **not** be considered.
 
----
 
 ## Notification
 
@@ -54,7 +51,6 @@ All applicants will be notified of the results by:
 
 Please be patient — every applicant will receive an email notification, **regardless of the outcome**.
 
----
 
 ## Subsidy Details
 
@@ -65,6 +61,5 @@ We offer financial assistance for:
 
 The number of grants awarded and the amount of funding provided will depend on the total number of applicants and the available budget.
 
----
 
 If you have any questions, please feel free to reach out to the organizing committee at [{{ site.email }}](mailto:{{ site.email }}).

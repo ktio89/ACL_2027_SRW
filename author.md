@@ -7,8 +7,6 @@ order : 1
 
 # Author Guidelines
 
-The following draft guidance is based on ACL 2026 SRW. Final ACL 2027 SRW requirements are <mark class="pending-info">TBA</mark>.
-
 The ACL has released policies for submission, review and citation. Accompanying these are guidelines for authors. ACL SRW 2027 will adhere to these policies and guidelines. Submissions should:
 
 - __Be relevant__: Submissions to ACL SRW 2027 should be relevant to the audience.
