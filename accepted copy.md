@@ -7,4 +7,6 @@ order : 1
 
 # Accepted Papers
 
-**Acceptance notifications and accepted papers:** <mark class="pending-info">TBA</mark>.
+**Acceptance notification date:** {{ site.data.srw_dates.acceptance.date | date: "%B %-d, %Y" }}.
+
+**Accepted papers:** <mark class="pending-info">TBA</mark>.

@@ -89,4 +89,4 @@ The style guidelines are specified under Submission Requirements in the [Call fo
 
 ## Paper Submission
 
-Submission links: <mark class="pending-info">TBA</mark>. See the [Call for Papers]({{ '/cfp' | relative_url }}) for direct submission and ARR commitment. Camera-ready materials are due **{{ site.data.srw_dates.camera_ready.date | date: "%B %-d, %Y" }}**.
+Submission links: [Direct Submission](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_Direct_Submission#tab-your-consoles) and [ARR Commitment](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_ARR_Commitment) on OpenReview. See the [Call for Papers]({{ '/cfp' | relative_url }}) for direct submission and ARR commitment. Camera-ready materials are due **{{ site.data.srw_dates.camera_ready.date | date: "%B %-d, %Y" }}**.

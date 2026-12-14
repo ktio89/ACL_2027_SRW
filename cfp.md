@@ -10,7 +10,7 @@ order : 1
 
 Student Research Workshop co-located with ACL 2027 in Kyoto, Japan.
 
-Submission link for the pre-submission mentorship program: <mark class="pending-info">TBA</mark>.
+Submission link for the pre-submission mentorship program: [OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_Pre-submission_Mentorship).
 
 ## About the Student Research Workshop
 
@@ -79,7 +79,7 @@ The SRW invites papers on topics related to computational linguistics, including
 
 The SRW offers students the opportunity to receive feedback prior to submitting their work for review. The goal of the pre-submission mentorship program is to improve the quality of writing and presentation of the student's work, not to critique the work itself. Participation is optional but encouraged. The pre-submission mentorship is not anonymous.
 
-Students wishing to participate in the pre-submission mentorship must submit their paper draft through OpenReview (link: <mark class="pending-info">TBA</mark>) by {{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}.
+Students wishing to participate in the pre-submission mentorship must submit their paper draft through [OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_Pre-submission_Mentorship) by {{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}.
 
 Note that even though the mentoring is not done anonymously, the paper needs to be anonymized. We will check for the formality of the paper including formatting before we match it with mentors.
 

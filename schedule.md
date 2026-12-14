@@ -8,7 +8,9 @@ permalink: /schedule
 
 **Workshop dates:** {{ site.data.srw_dates.workshop.display }}.
 
-**Venue:** <mark class="pending-info">TBA</mark>.
+**ACL 2027 conference venue:** [Kyoto International Conference Center](https://2027.aclweb.org/venue/), Kyoto, Japan.
+
+**SRW room:** <mark class="pending-info">TBA</mark>.
 
 ## Oral Session
 
