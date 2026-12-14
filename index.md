@@ -7,8 +7,6 @@ order: 1
 
 # Welcome to ACL SRW 2027!
 
-<p style="color: #b00020;"><strong>This website is under construction. All information is preliminary and has yet to be confirmed.</strong></p>
-
 The ACL 2027 Student Research Workshop (SRW) will be held in conjunction with [ACL 2027](https://2027.aclweb.org/) in Kyoto, Japan, from August 17–22, 2027. It is a forum to bring together students investigating various areas of Computational Linguistics, Natural Language Processing and Machine Learning. The workshop provides an excellent opportunity for participants to present their work and to receive mentorship and valuable feedback from the international research community.
 
 The workshop’s goal is to aid students at multiple stages of their education, including highschool, undergraduate, MSc/MA, junior and senior PhD students, in getting familiar with conducting and presenting their research.
