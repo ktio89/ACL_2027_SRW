@@ -82,7 +82,7 @@ The SRW invites papers on topics related to computational linguistics, including
 
 The SRW offers students the opportunity to receive feedback prior to submitting their work for review. The goal of the pre-submission mentorship program is to improve the quality of writing and presentation of the student's work, not to critique the work itself. Participation is optional but encouraged. The pre-submission mentorship is not anonymous.
 
-Submit a draft by **{{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}**. Application link: TBA.
+Students wishing to participate in the pre-submission mentorship must submit their paper draft through OpenReview by **{{ site.data.srw_dates.mentorship_application.date | date: "%B %-d, %Y" }}**. Application link: TBA.
 
 Note that even though the mentoring is not done anonymously, the paper needs to be anonymized. We will check for the formality of the paper including formatting before we match it with mentors.
 
@@ -92,5 +92,7 @@ You CAN submit a paper at the SRW submission deadline even if you did not partic
 
 ## How to submit
 
-- **Direct submission:** Submit through OpenReview by **{{ site.data.srw_dates.submission.date | date: "%B %-d, %Y" }}**. Submission link: TBA.
-- **ACL Rolling Review (ARR):** Commit a paper with ARR reviews and a meta-review by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}**. Commitment link and eligible ARR rounds: TBA.
+There are two routes for paper submission:
+
+* **Direct submission**: Papers should be submitted through OpenReview by **{{ site.data.srw_dates.submission.date | date: "%B %-d, %Y" }}**. Submission link: TBA. Each paper will receive a minimum of three reviews. The review process will be double-blind. Reviewers will not see authors, authors will not see reviewers. Reviews and submissions will not be made publicly visible.
+* **ACL Rolling Review (ARR) Papers**: Papers which have already been reviewed through the ACL Rolling Review (ARR) system can be committed to ACL SRW 2027 by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}**. These papers will not be re-reviewed. Program Chairs will make acceptance decisions based on the ARR reviews and meta-reviews. ARR papers should be committed through OpenReview. When making a new submission, you will be able to specify the details of the ARR paper that you want to commit, including the OpenReview ID of your paper. Commitment link and eligible ARR rounds: TBA.
