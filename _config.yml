@@ -20,7 +20,7 @@ theme: jekyll-theme-cayman
 # Site Settings
 locale                   : "en"
 baseurl                  : "/ACL_2027_SRW"
-title                    : "ACL Student Research Workshop (SRW) 2027"
+title                    : "ACL 2027: Student Research Workshop (SRW)"
 title_separator          : "-"
 name                     : "ACL"
 tagline                  : "Kyoto, Japan · August 17–22, 2027 (ACL conference)"

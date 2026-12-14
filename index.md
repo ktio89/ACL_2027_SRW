@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "ACL Student Research Workshop (SRW) 2027"
+title: "ACL 2027: Student Research Workshop (SRW)"
 permalink: /
 order: 1
 ---
