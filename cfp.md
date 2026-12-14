@@ -49,31 +49,36 @@ Short papers consist of up to four (4) pages of content, plus an unlimited numbe
 
 Authors are encouraged to use the additional page to address reviewers’ comments.
 Paper submissions must use the official ACL style templates, which are available as an <a href="https://www.overleaf.com/read/crtcwgxzjskr">Overleaf template</a> and also a <a href="https://github.com/acl-org/ACLPUB/tree/master/templates">downloadable directly</a> (Latex and Word). We strongly encourage participants to use the Latex template. All submissions must be in PDF format and must conform to the official style guidelines, which are contained in these template files. The review process will be double-blind, and thus all submissions must be anonymized.
-The SRW invites papers on topics related to computational linguistics, including but not limited to the following:
+The SRW invites papers on topics covered by [ACL 2027’s submission topics](https://2027.aclweb.org/calls/main/#submission-topics), including the following areas.
 
-- Computational Social Science and Social Media
+- Special Theme: Homogenization and knowledge collapse in LLMs
+- Clinical and Biomedical Applications
+- Computational Social Science and Cultural Analytics
 - Dialogue and Interactive Systems
 - Discourse and Pragmatics
-- Ethics and NLP
+- Efficient Methods for NLP
+- Ethics, Bias, and Fairness
+- Human-Centered NLP and Human-AI Interaction
 - Information Extraction
 - Information Retrieval and Text Mining
 - Interpretability and Analysis of Models for NLP
-- Language Grounding to Vision, Robotics, and Beyond
-- Large Language Models
+- Language Diversity and NLP for Low-resourced Languages
+- Language Modeling
 - Linguistic Theories, Cognitive Modeling, and Psycholinguistics
 - Machine Learning for NLP
-- Machine Translation and Multilinguality
+- Machine Translation
+- Multilingualism and Cross-Lingual NLP
+- Multimodality and Language Grounding to Vision, Robotics and Beyond
+- NLP and Code Models
+- NLP and Symbolic Reasoning
 - NLP Applications
 - Phonology, Morphology, and Word Segmentation
 - Question Answering
-- Resources and Evaluation
-- Semantics: Lexical
-- Semantics: Sentence-level Semantics, Textual - Inference, and Other Areas
+- Semantics: Lexical and Sentence-Level
 - Sentiment Analysis, Stylistic Analysis, and Argument Mining
-- Speech and Multimodality
+- Speech Recognition, Text-to-Speech and Spoken Language Understanding
 - Summarization
-- Syntax: Tagging, Chunking, and Parsing
-- Thesis Proposals
+- Syntax: Tagging, Chunking and Parsing
 
 ## Pre-Submission Mentorship Program
 
