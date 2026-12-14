@@ -23,6 +23,7 @@ Dec 11, 2026: SRW website is launched.
 
 <section class="home-chairs" aria-labelledby="chairs">
   <h2 id="chairs">Chairs</h2>
+  <p>Listed in alphabetical order.</p>
   <ul class="chair-list">
     <li>
       <img src="https://emrecanacikgoz.github.io/imgs/emrecan.jpg" alt="Portrait of Emre Can Acikgoz" width="144" height="144" loading="lazy">
