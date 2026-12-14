@@ -17,7 +17,7 @@ Contact us via email at [{{ site.email }}](mailto:{{ site.email }}) for any ques
 
 ## News
 
-Dec 11, 2026: SRW website is launched.
+Dec 14, 2026: SRW website is launched.
 
 <section class="home-chairs" aria-labelledby="chairs">
   <h2 id="chairs">Chairs</h2>
