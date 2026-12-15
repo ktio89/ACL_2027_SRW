@@ -7,7 +7,10 @@
     {% include page-header.html %}
 
     <section class="main-content">
-      {% include important-dates.html %}
+      {% assign pages_without_dates = '/why-srw,/accepted_papers,/travel_grant,/organization,/faq' | split: ',' %}
+      {% unless pages_without_dates contains page.url %}
+        {% include important-dates.html %}
+      {% endunless %}
       {{ content }}
       {% include page-footer.html %}
     </section>
