@@ -190,7 +190,25 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
   }
 }
 
-.project-name { margin: 0; }
+.project-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 100%;
+  margin: 0;
+}
+.project-logo {
+  flex: none;
+  width: 4rem;
+  height: auto;
+  padding: 0.4rem;
+  background: #fff;
+  border-radius: 0.4rem;
+}
+@media screen and (max-width: 42em) {
+  .project-name { gap: 0.65rem; }
+  .project-logo { width: 3rem; }
+}
 @media screen and (min-width: 64em) { .project-name { font-size: 3.25rem; } }
 @media screen and (min-width: 42em) and (max-width: 64em) { .project-name { font-size: 2.25rem; } }
 @media screen and (max-width: 42em) { .project-name { font-size: 1.75rem; } }
