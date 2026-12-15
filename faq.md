@@ -41,9 +41,9 @@ Yes, a systematic literature survey is suitable for submission to the ACL SRW, p
 __A:__ Commit by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %Y" }}**. Use [ARR Commitment on OpenReview](https://openreview.net/group?id=aclweb.org/ACL/2027/SRW_ARR_Commitment). Eligible ARR rounds are Jan &amp; Mar 2027.
 
 #### Q: If I have a paper that has been reviewed by different rounds of ARR, do I have to use the latest ARR review for commitment to ACL SRW 2027, or can I choose to commit the reviews from a previous round?
-__A:__ Please submit the newest reviews.
+__A:__ Authors are free to choose which round ARR submission they wish to commit.
 
 #### Q: In case the student author is unable to attend due to university examinations, is it possible for the equally contributing other author to apply for the travel grant?
-__A:__ Grant eligibility for co-authors is <mark class="pending-info">TBA</mark>.
+__A:__ Yes. If the student first author cannot attend due to university examinations, another student who shares first authorship on the paper may apply for the travel grant.
 
 Organizer email: [{{ site.email }}](mailto:{{ site.email }}).
