@@ -14,9 +14,9 @@
 </nav>
 
 <section class="page-header">
+  {% assign title_prefix = site.title | split: ':' | first | append: ':' %}
   <h1 class="project-name">
-    <img class="project-logo" src="{{ '/images/acl-2027-acl-plain-logo.png' | relative_url }}" alt="" width="160" height="112">
-    <span>{{ site.title }}</span>
+    <span class="project-title-prefix"><img class="project-logo" src="{{ '/images/acl-2027-acl-plain-logo.png' | relative_url }}" alt="" width="160" height="112"> {{ title_prefix }}</span> {{ site.title | remove_first: title_prefix | strip }}
   </h1>
   <h2 class="project-tagline">{{ site.tagline }}</h2>
 </section>
