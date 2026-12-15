@@ -145,6 +145,9 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
 .main-content a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 
 .site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
   background: #fff;
   border-bottom: 1px solid var(--line);
 }
@@ -172,9 +175,6 @@ html body { background-color: #faf9ff; padding: 0; margin: 0; font-family: "Open
   text-decoration: none;
 }
 .site-nav a:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
-@media screen and (min-width: 64em) {
-  .site-nav { position: sticky; top: 0; z-index: 2; }
-}
 @media screen and (max-width: 42em) {
   .site-nav ul { gap: 0.1rem 0.3rem; padding-inline: 0.5rem; }
   .site-nav a { padding: 0.4rem; }
