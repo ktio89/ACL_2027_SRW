@@ -44,6 +44,6 @@ __A:__ Commit by **{{ site.data.srw_dates.arr_commitment.date | date: "%B %-d, %
 __A:__ Authors are free to choose which round ARR submission they wish to commit.
 
 #### Q: In case the student author is unable to attend due to university examinations, is it possible for the equally contributing other author to apply for the travel grant?
-__A:__ Yes. If the student first author cannot attend due to university examinations, another student who shares first authorship on the paper may apply for the travel grant.
+__A:__ Yes. If the student cannot attend due to university examinations, another student who is explicitly mentioned as "equal contribution" on the paper may apply for the travel grant.
 
 Organizer email: [{{ site.email }}](mailto:{{ site.email }}).
